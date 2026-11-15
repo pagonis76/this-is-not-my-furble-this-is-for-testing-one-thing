@@ -42,10 +42,10 @@
         ]
     },
     { 
-        "file": "PERS.dlc", 
-        "title": "personality code patch",
+        "file": "TESTING.dlc", 
+        "title": "testing for keeboo only",
         "buttons": [
-            { "title": "send custom hex codes 200A00 to 200A06 to change the personality", "action": [75,0,0,0] }
+            { "title": "test", "action": [73,0,0,6] }
         ]
     }
 ]
